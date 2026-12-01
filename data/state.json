@@ -2834,9 +2834,10 @@
     "2026-11-30|Anguilla|Anguila 9PM": "done",
     "2026-11-30|La Nacional|Loteria Nacional- Noche": "done",
     "2026-12-01|La Primera|Quiniela La Primera": "done",
-    "2026-12-01|La Suerte|Quiniela La Suerte": "done"
+    "2026-12-01|La Suerte|Quiniela La Suerte": "done",
+    "2026-12-01|Anguilla|Anguila 1PM": "done"
   },
-  "last_event_key": "2026-12-01|La Suerte|Quiniela La Suerte",
+  "last_event_key": "2026-12-01|Anguilla|Anguila 1PM",
   "sent_by_target_fp": {
     "2026-02-19 12:00|La Primera|Quiniela La Primera": "b9eda51058778462",
     "2026-02-19 12:30|La Suerte|Quiniela La Suerte": "dbcbd970c5163e2d",
@@ -5074,7 +5075,8 @@
     "2026-11-30 21:00|La Nacional|Loteria Nacional- Noche": "6687bc101982a77f",
     "2026-12-01 12:00|La Primera|Quiniela La Primera": "ad6ebf698b91e59d",
     "2026-12-01 12:30|La Suerte|Quiniela La Suerte": "d3b0e1395d870229",
-    "2026-12-01 13:00|Anguilla|Anguila 1PM": "1490b64c6b3e597b"
+    "2026-12-01 13:00|Anguilla|Anguila 1PM": "1490b64c6b3e597b",
+    "2026-12-01 14:30|La Nacional|Loteria Nacional- Gana Más": "b25d42b2213cfde6"
   },
   "last_wait_key": ""
 }
