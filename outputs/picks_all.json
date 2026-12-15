@@ -1,55 +1,55 @@
 {
-  "generated_at": "2026-12-15T16:15:41.419178-04:00",
-  "event_key": "2026-12-15|La Nacional|Loteria Nacional- Gana Más",
+  "generated_at": "2026-12-15T18:21:24.068824-04:00",
+  "event_key": "2026-12-15|TEST|NO-UPDATE",
   "items": [
     {
-      "generated_at": "2026-12-15T16:15:19.895169-04:00",
-      "event_key": "2026-12-15|La Nacional|Loteria Nacional- Gana Más",
+      "generated_at": "2026-12-15T18:21:23.145328-04:00",
+      "event_key": "2026-12-15|TEST|NO-UPDATE",
       "target": {
-        "time_rd": "2026-12-15 18:00",
-        "lottery": "Anguilla",
-        "draw": "Anguila 6PM"
+        "time_rd": "2026-12-15 19:00",
+        "lottery": "La Primera",
+        "draw": "Quiniela La Primera Noche"
       },
       "best_play": {
-        "time_rd": "2026-12-15 18:00",
-        "lottery": "Anguilla",
-        "draw": "Anguila 6PM",
+        "time_rd": "2026-12-15 19:00",
+        "lottery": "La Primera",
+        "draw": "Quiniela La Primera Noche",
         "top12": [
-          "07",
-          "13",
-          "36",
-          "03",
-          "26",
-          "00",
-          "66",
-          "33",
-          "54",
-          "27",
-          "71",
-          "70"
+          "81",
+          "97",
+          "88",
+          "65",
+          "31",
+          "14",
+          "18",
+          "41",
+          "09",
+          "79",
+          "05",
+          "47"
         ],
         "topq": [
-          "07",
-          "13",
-          "36"
+          "81",
+          "97",
+          "88"
         ],
         "pales": [
-          "07-13",
-          "07-36",
-          "03-07"
+          "81-97",
+          "81-88",
+          "65-81"
         ],
-        "fingerprint": "305af0ac59c6b14b",
+        "fingerprint": "8c46e63c79c15dbf",
         "ok_alert": false,
-        "best_signal": 0.00017566196951110779,
-        "best_a11": 7,
+        "best_signal": 0.001681153433216694,
+        "best_a11": 11,
         "debug": {
-          "best_signal_hist": 0.00017566196951110779,
-          "best_a11_hist": 7,
+          "best_signal_hist": 0.001681153433216694,
+          "best_a11_hist": 11,
           "has_intraday_sources": 0,
           "intraday_events": 0,
           "today_observed_nums": 14,
-          "source_pairs_today": 5,
-          "source_rows_hist_used": 3011
+          "source_pairs_today": 7,
+          "source_rows_hist_used": 4079
         }
       }
     }
