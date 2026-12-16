@@ -2374,3 +2374,5 @@ key,date,time_rd,lottery,draw,result,best_signal,best_a11,ok_alert,hits_quiniela
 2026-12-15|Anguilla|Anguila 6PM|2026-12-15 18:00,2026-12-15,2026-12-15 18:00,Anguilla,Anguila 6PM,03-68-28,0.00017566196951110779,7,False,0,1,0,3011.0
 2026-12-15|La Suerte|Quiniela La Suerte 6PM|2026-12-15 18:00,2026-12-15,2026-12-15 18:00,La Suerte,Quiniela La Suerte 6PM,71-65-93,0.0018543482453428643,11,False,1,1,0,3011.0
 2026-12-15|La Primera|Quiniela La Primera Noche|2026-12-15 19:00,2026-12-15,2026-12-15 19:00,La Primera,Quiniela La Primera Noche,36-29-98,0.001681153433216694,11,False,0,0,0,4079.0
+2026-12-15|Anguilla|Anguila 9PM|2026-12-15 21:00,2026-12-15,2026-12-15 21:00,Anguilla,Anguila 9PM,23-83-56,0.003641767528589405,12,False,0,1,0,6954.0
+2026-12-15|La Nacional|Loteria Nacional- Noche|2026-12-15 21:00,2026-12-15,2026-12-15 21:00,La Nacional,Loteria Nacional- Noche,46-47-11,0.004333349921164499,15,True,0,1,0,6954.0
