@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-12-17T13:20:18.952096-04:00",
-  "event_key": "2026-12-17|Anguilla|Anguila 1PM",
+  "generated_at": "2026-12-17T16:15:47.070037-04:00",
+  "event_key": "2026-12-17|La Nacional|Loteria Nacional- Gana Más",
   "target": {
-    "time_rd": "2026-12-17 14:30",
-    "lottery": "La Nacional",
-    "draw": "Loteria Nacional- Gana Más"
+    "time_rd": "2026-12-17 18:00",
+    "lottery": "La Suerte",
+    "draw": "Quiniela La Suerte 6PM"
   },
   "best_play": {
-    "time_rd": "2026-12-17 14:30",
-    "lottery": "La Nacional",
-    "draw": "Loteria Nacional- Gana Más",
+    "time_rd": "2026-12-17 18:00",
+    "lottery": "La Suerte",
+    "draw": "Quiniela La Suerte 6PM",
     "top12": [
-      "88",
+      "11",
+      "53",
+      "23",
       "00",
-      "37",
-      "22",
-      "20",
-      "40",
-      "89",
-      "64",
-      "13",
-      "41",
-      "95",
-      "42"
+      "35",
+      "92",
+      "66",
+      "73",
+      "21",
+      "30",
+      "51",
+      "07"
     ],
     "topq": [
-      "88",
-      "00",
-      "37"
+      "11",
+      "53",
+      "23"
     ],
     "pales": [
-      "00-88",
-      "37-88",
-      "22-88"
+      "11-53",
+      "11-23",
+      "00-11"
     ],
-    "fingerprint": "cdf12f7810c20dbe",
+    "fingerprint": "f8265ce317280e6f",
     "ok_alert": false,
-    "best_signal": 0.004541530618450236,
-    "best_a11": 6,
+    "best_signal": 0.0013424128075720189,
+    "best_a11": 10,
     "debug": {
-      "best_signal_hist": 0.004541530618450236,
-      "best_a11_hist": 6,
+      "best_signal_hist": 0.0013424128075720189,
+      "best_a11_hist": 10,
       "has_intraday_sources": 0,
       "intraday_events": 0,
-      "today_observed_nums": 12,
-      "source_pairs_today": 4,
-      "source_rows_hist_used": 1815
+      "today_observed_nums": 14,
+      "source_pairs_today": 5,
+      "source_rows_hist_used": 3006
     }
   }
 }
