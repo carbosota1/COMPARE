@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-12-17T16:15:47.070037-04:00",
-  "event_key": "2026-12-17|La Nacional|Loteria Nacional- Gana Más",
+  "generated_at": "2026-12-17T18:22:40.302205-04:00",
+  "event_key": "2026-12-17|La Suerte|Quiniela La Suerte 6PM",
   "target": {
-    "time_rd": "2026-12-17 18:00",
-    "lottery": "La Suerte",
-    "draw": "Quiniela La Suerte 6PM"
+    "time_rd": "2026-12-17 19:00",
+    "lottery": "La Primera",
+    "draw": "Quiniela La Primera Noche"
   },
   "best_play": {
-    "time_rd": "2026-12-17 18:00",
-    "lottery": "La Suerte",
-    "draw": "Quiniela La Suerte 6PM",
+    "time_rd": "2026-12-17 19:00",
+    "lottery": "La Primera",
+    "draw": "Quiniela La Primera Noche",
     "top12": [
-      "11",
-      "53",
-      "23",
-      "00",
-      "35",
-      "92",
-      "66",
-      "73",
-      "21",
-      "30",
-      "51",
-      "07"
+      "58",
+      "38",
+      "65",
+      "19",
+      "31",
+      "14",
+      "18",
+      "41",
+      "09",
+      "79",
+      "05",
+      "47"
     ],
     "topq": [
-      "11",
-      "53",
-      "23"
+      "58",
+      "38",
+      "65"
     ],
     "pales": [
-      "11-53",
-      "11-23",
-      "00-11"
+      "38-58",
+      "58-65",
+      "19-58"
     ],
-    "fingerprint": "f8265ce317280e6f",
+    "fingerprint": "60b44a75f7bae763",
     "ok_alert": false,
-    "best_signal": 0.0013424128075720189,
-    "best_a11": 10,
+    "best_signal": 0.0014679919544248001,
+    "best_a11": 12,
     "debug": {
-      "best_signal_hist": 0.0013424128075720189,
-      "best_a11_hist": 10,
+      "best_signal_hist": 0.0014679919544248001,
+      "best_a11_hist": 12,
       "has_intraday_sources": 0,
       "intraday_events": 0,
-      "today_observed_nums": 14,
-      "source_pairs_today": 5,
-      "source_rows_hist_used": 3006
+      "today_observed_nums": 19,
+      "source_pairs_today": 7,
+      "source_rows_hist_used": 5556
     }
   }
 }
