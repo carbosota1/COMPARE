@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-12-17T19:21:29.526786-04:00",
-  "event_key": "2026-12-17|La Primera|Quiniela La Primera Noche",
+  "generated_at": "2026-12-18T10:36:14.924808-04:00",
+  "event_key": "2026-12-18|TEST|NO-UPDATE",
   "target": {
-    "time_rd": "2026-12-17 21:00",
-    "lottery": "La Nacional",
-    "draw": "Loteria Nacional- Noche"
+    "time_rd": "2026-12-18 12:00",
+    "lottery": "La Primera",
+    "draw": "Quiniela La Primera"
   },
   "best_play": {
-    "time_rd": "2026-12-17 21:00",
-    "lottery": "La Nacional",
-    "draw": "Loteria Nacional- Noche",
+    "time_rd": "2026-12-18 12:00",
+    "lottery": "La Primera",
+    "draw": "Quiniela La Primera",
     "top12": [
-      "27",
-      "49",
-      "41",
-      "11",
-      "37",
-      "38",
-      "80",
-      "61",
-      "07",
+      "64",
+      "10",
+      "23",
       "90",
-      "84",
-      "87"
+      "14",
+      "56",
+      "83",
+      "80",
+      "96",
+      "34",
+      "65",
+      "24"
     ],
     "topq": [
-      "27",
-      "49",
-      "41"
+      "64",
+      "10",
+      "23"
     ],
     "pales": [
-      "27-49",
-      "27-41",
-      "11-27"
+      "10-64",
+      "23-64",
+      "64-90"
     ],
-    "fingerprint": "699fe238e36a2871",
+    "fingerprint": "eaba3b466478a18b",
     "ok_alert": false,
-    "best_signal": 0.0016423277453795025,
-    "best_a11": 11,
+    "best_signal": 0.0023312896520381967,
+    "best_a11": 4,
     "debug": {
-      "best_signal_hist": 0.0016423277453795025,
-      "best_a11_hist": 11,
+      "best_signal_hist": 0.0023312896520381967,
+      "best_a11_hist": 4,
       "has_intraday_sources": 0,
       "intraday_events": 0,
-      "today_observed_nums": 22,
-      "source_pairs_today": 8,
-      "source_rows_hist_used": 7375
+      "today_observed_nums": 0,
+      "source_pairs_today": 1,
+      "source_rows_hist_used": 3207
     }
   }
 }
