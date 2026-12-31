@@ -2500,3 +2500,5 @@ key,date,time_rd,lottery,draw,result,best_signal,best_a11,ok_alert,hits_quiniela
 2026-12-31|La Suerte|Quiniela La Suerte|2026-12-31 12:30,2026-12-31,2026-12-31 12:30,La Suerte,Quiniela La Suerte,49-27-54,0.004368660067735445,6,False,0,0,0,495.0
 2026-12-31|Anguilla|Anguila 1PM|2026-12-31 13:00,2026-12-31,2026-12-31 13:00,Anguilla,Anguila 1PM,61-49-59,0.0018105762509089578,7,False,1,1,0,1099.0
 2026-12-31|La Nacional|Loteria Nacional- Gana Más|2026-12-31 14:30,2026-12-31,2026-12-31 14:30,La Nacional,Loteria Nacional- Gana Más,38-06-07,0.0003372793946934847,3,False,0,0,0,1537.0
+2026-12-31|Anguilla|Anguila 6PM|2026-12-31 18:00,2026-12-31,2026-12-31 18:00,Anguilla,Anguila 6PM,19-09-33,0.0006886287678644474,8,False,0,1,0,2812.0
+2026-12-31|La Suerte|Quiniela La Suerte 6PM|2026-12-31 18:00,2026-12-31,2026-12-31 18:00,La Suerte,Quiniela La Suerte 6PM,51-60-03,0.0011230525744790251,11,False,0,1,0,2812.0
