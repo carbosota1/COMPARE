@@ -1,55 +1,55 @@
 {
-  "generated_at": "2027-01-01T12:20:22.351420-04:00",
-  "event_key": "2027-01-01|La Primera|Quiniela La Primera",
+  "generated_at": "2027-01-01T12:44:32.061764-04:00",
+  "event_key": "2027-01-01|TEST|NO-UPDATE",
   "items": [
     {
-      "generated_at": "2027-01-01T12:20:21.514953-04:00",
-      "event_key": "2027-01-01|La Primera|Quiniela La Primera",
+      "generated_at": "2027-01-01T12:44:31.272141-04:00",
+      "event_key": "2027-01-01|TEST|NO-UPDATE",
       "target": {
-        "time_rd": "2027-01-01 12:30",
-        "lottery": "La Suerte",
-        "draw": "Quiniela La Suerte"
+        "time_rd": "2027-01-01 13:00",
+        "lottery": "Anguilla",
+        "draw": "Anguila 1PM"
       },
       "best_play": {
-        "time_rd": "2027-01-01 12:30",
-        "lottery": "La Suerte",
-        "draw": "Quiniela La Suerte",
+        "time_rd": "2027-01-01 13:00",
+        "lottery": "Anguilla",
+        "draw": "Anguila 1PM",
         "top12": [
           "25",
-          "31",
-          "46",
-          "18",
-          "65",
-          "07",
-          "63",
+          "33",
           "60",
-          "99",
-          "29",
-          "30",
-          "35"
+          "62",
+          "81",
+          "65",
+          "77",
+          "57",
+          "94",
+          "59",
+          "83",
+          "82"
         ],
         "topq": [
           "25",
-          "31",
-          "46"
+          "33",
+          "60"
         ],
         "pales": [
-          "25-31",
-          "25-46",
-          "18-25"
+          "25-33",
+          "25-60",
+          "25-62"
         ],
-        "fingerprint": "1722a90e21aedcb1",
+        "fingerprint": "1c43e5edc5c3f984",
         "ok_alert": false,
-        "best_signal": 0.0019389690999713574,
-        "best_a11": 4,
+        "best_signal": 0.007469281773612773,
+        "best_a11": 1,
         "debug": {
-          "best_signal_hist": 0.0019389690999713574,
-          "best_a11_hist": 4,
+          "best_signal_hist": 0.007469281773612773,
+          "best_a11_hist": 1,
           "has_intraday_sources": 0,
           "intraday_events": 0,
           "today_observed_nums": 6,
-          "source_pairs_today": 2,
-          "source_rows_hist_used": 446
+          "source_pairs_today": 3,
+          "source_rows_hist_used": 701
         }
       }
     }
