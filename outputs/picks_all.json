@@ -1,55 +1,55 @@
 {
-  "generated_at": "2027-01-01T12:44:32.061764-04:00",
+  "generated_at": "2027-01-01T13:20:21.849577-04:00",
   "event_key": "2027-01-01|TEST|NO-UPDATE",
   "items": [
     {
-      "generated_at": "2027-01-01T12:44:31.272141-04:00",
+      "generated_at": "2027-01-01T13:20:20.280507-04:00",
       "event_key": "2027-01-01|TEST|NO-UPDATE",
       "target": {
-        "time_rd": "2027-01-01 13:00",
-        "lottery": "Anguilla",
-        "draw": "Anguila 1PM"
+        "time_rd": "2027-01-01 14:30",
+        "lottery": "La Nacional",
+        "draw": "Loteria Nacional- Gana Más"
       },
       "best_play": {
-        "time_rd": "2027-01-01 13:00",
-        "lottery": "Anguilla",
-        "draw": "Anguila 1PM",
+        "time_rd": "2027-01-01 14:30",
+        "lottery": "La Nacional",
+        "draw": "Loteria Nacional- Gana Más",
         "top12": [
-          "25",
           "33",
-          "60",
-          "62",
-          "81",
-          "65",
-          "77",
-          "57",
-          "94",
-          "59",
-          "83",
-          "82"
+          "25",
+          "20",
+          "40",
+          "64",
+          "41",
+          "89",
+          "13",
+          "22",
+          "95",
+          "37",
+          "63"
         ],
         "topq": [
-          "25",
           "33",
-          "60"
+          "25",
+          "20"
         ],
         "pales": [
           "25-33",
-          "25-60",
-          "25-62"
+          "20-33",
+          "33-40"
         ],
-        "fingerprint": "1c43e5edc5c3f984",
+        "fingerprint": "35181e599c8e24aa",
         "ok_alert": false,
-        "best_signal": 0.007469281773612773,
-        "best_a11": 1,
+        "best_signal": 0.0006819589303844619,
+        "best_a11": 7,
         "debug": {
-          "best_signal_hist": 0.007469281773612773,
-          "best_a11_hist": 1,
+          "best_signal_hist": 0.0006819589303844619,
+          "best_a11_hist": 7,
           "has_intraday_sources": 0,
           "intraday_events": 0,
           "today_observed_nums": 6,
-          "source_pairs_today": 3,
-          "source_rows_hist_used": 701
+          "source_pairs_today": 4,
+          "source_rows_hist_used": 894
         }
       }
     }
