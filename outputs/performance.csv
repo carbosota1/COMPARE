@@ -2509,3 +2509,5 @@ key,date,time_rd,lottery,draw,result,best_signal,best_a11,ok_alert,hits_quiniela
 2027-01-01|La Suerte|Quiniela La Suerte|2027-01-01 12:30,2027-01-01,2027-01-01 12:30,La Suerte,Quiniela La Suerte,49-27-54,0.0019389690999713574,4,False,0,0,0,446.0
 2027-01-01|Anguilla|Anguila 1PM|2027-01-01 13:00,2027-01-01,2027-01-01 13:00,Anguilla,Anguila 1PM,61-49-59,0.007469281773612773,1,False,0,1,0,701.0
 2027-01-01|La Nacional|Loteria Nacional- Gana Más|2027-01-01 14:30,2027-01-01,2027-01-01 14:30,La Nacional,Loteria Nacional- Gana Más,38-06-07,0.0006819589303844619,7,False,0,0,0,894.0
+2027-01-01|Anguilla|Anguila 6PM|2027-01-01 18:00,2027-01-01,2027-01-01 18:00,Anguilla,Anguila 6PM,19-09-33,0.004051498737828894,14,False,1,1,0,3019.0
+2027-01-01|La Suerte|Quiniela La Suerte 6PM|2027-01-01 18:00,2027-01-01,2027-01-01 18:00,La Suerte,Quiniela La Suerte 6PM,51-60-03,0.0016259784649846677,11,False,0,1,0,3019.0
