@@ -3153,9 +3153,10 @@
     "2027-01-01|La Nacional|Loteria Nacional- Noche": "done",
     "2027-01-01|La Suerte|Quiniela La Suerte 6PM": "done",
     "2027-01-02|Anguilla|Anguila 10AM": "done",
-    "2027-01-02|La Primera|Quiniela La Primera": "done"
+    "2027-01-02|La Primera|Quiniela La Primera": "done",
+    "2027-01-02|La Suerte|Quiniela La Suerte": "done"
   },
-  "last_event_key": "2027-01-02|La Primera|Quiniela La Primera",
+  "last_event_key": "2027-01-02|La Suerte|Quiniela La Suerte",
   "sent_by_target_fp": {
     "2026-02-19 12:00|La Primera|Quiniela La Primera": "b9eda51058778462",
     "2026-02-19 12:30|La Suerte|Quiniela La Suerte": "dbcbd970c5163e2d",
