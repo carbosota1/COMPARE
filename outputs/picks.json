@@ -1,51 +1,51 @@
 {
-  "generated_at": "2027-01-02T10:42:57.566630-04:00",
-  "event_key": "2027-01-02|TEST|NO-UPDATE",
+  "generated_at": "2027-01-02T12:21:43.895654-04:00",
+  "event_key": "2027-01-02|La Primera|Quiniela La Primera",
   "target": {
-    "time_rd": "2027-01-02 12:00",
-    "lottery": "La Primera",
-    "draw": "Quiniela La Primera"
+    "time_rd": "2027-01-02 12:30",
+    "lottery": "La Suerte",
+    "draw": "Quiniela La Suerte"
   },
   "best_play": {
-    "time_rd": "2027-01-02 12:00",
-    "lottery": "La Primera",
-    "draw": "Quiniela La Primera",
+    "time_rd": "2027-01-02 12:30",
+    "lottery": "La Suerte",
+    "draw": "Quiniela La Suerte",
     "top12": [
-      "64",
-      "10",
-      "23",
-      "90",
-      "14",
-      "80",
-      "56",
-      "83",
-      "96",
+      "76",
+      "98",
+      "63",
+      "18",
       "65",
-      "24",
-      "91"
+      "07",
+      "60",
+      "99",
+      "46",
+      "29",
+      "30",
+      "35"
     ],
     "topq": [
-      "64",
-      "10",
-      "23"
+      "76",
+      "98",
+      "63"
     ],
     "pales": [
-      "10-64",
-      "23-64",
-      "64-90"
+      "76-98",
+      "63-76",
+      "18-76"
     ],
-    "fingerprint": "f95455e3d9fa44d4",
+    "fingerprint": "e3c29167aa1d618e",
     "ok_alert": false,
-    "best_signal": 0.0023398062342336557,
-    "best_a11": 4,
+    "best_signal": 0.003427522870509939,
+    "best_a11": 5,
     "debug": {
-      "best_signal_hist": 0.0023398062342336557,
-      "best_a11_hist": 4,
+      "best_signal_hist": 0.003427522870509939,
+      "best_a11_hist": 5,
       "has_intraday_sources": 0,
       "intraday_events": 0,
-      "today_observed_nums": 0,
-      "source_pairs_today": 1,
-      "source_rows_hist_used": 3252
+      "today_observed_nums": 6,
+      "source_pairs_today": 2,
+      "source_rows_hist_used": 480
     }
   }
 }
